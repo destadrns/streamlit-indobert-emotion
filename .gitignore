@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Bobot model (>100 MB, dihosting pada GitHub Releases v1.0.0)
+models/paralinguistik_s43_f4/model.safetensors
+*.safetensors.tmp
+*.pt
+*.bin
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/

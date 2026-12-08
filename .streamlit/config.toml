@@ -1,0 +1,22 @@
+[server]
+# Watcher Streamlit menelusuri modul lazy transformers dan membuat impor macet atau gagal (ImportError).
+fileWatcherType = "none"
+
+[theme]
+base = "light"
+primaryColor = "#2B4C7E"
+backgroundColor = "#F8F9FB"
+secondaryBackgroundColor = "#EFF2F7"
+textColor = "#1E293B"
+borderColor = "#D8DFE9"
+dataframeBorderColor = "#DCE2EB"
+dataframeHeaderBackgroundColor = "#EEF2F7"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+codeBackgroundColor = "#EBF0F7"
+codeTextColor = "#233D63"
+baseFontSize = 15
+metricValueFontSize = "1.65rem"
+headingFontSizes = ["1.75rem", "1.25rem", "1.05rem"]
+chartCategoricalColors = ["#2B4C7E", "#4F6D9A", "#7A93B8", "#94A3B8", "#B44332"]

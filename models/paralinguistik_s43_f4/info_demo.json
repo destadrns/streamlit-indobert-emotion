@@ -1,0 +1,19 @@
+{
+  "skenario": "paralinguistik",
+  "seed": 43,
+  "fold": 4,
+  "epoch_dilatih": 10,
+  "loss_val_akhir": 0.6951480507850647,
+  "macro_f1_val_akhir": 0.7276422730888992,
+  "macro_f1_uji": 0.665340536612835,
+  "akurasi_uji": 0.6944971537001897,
+  "max_len": 384,
+  "label": [
+    "Anger",
+    "Fear",
+    "Happy",
+    "Love",
+    "Sadness"
+  ],
+  "macro_f1_uji_notebook_04": 0.6723079829624883
+}
