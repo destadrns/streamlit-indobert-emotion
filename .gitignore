@@ -4,6 +4,9 @@ __pycache__/
 .venv/
 venv/
 
+# Rahasia lokal Streamlit (jangan pernah masuk ke repositori publik)
+.streamlit/secrets.toml
+
 # Bobot model (>100 MB, dihosting pada GitHub Releases v1.0.0)
 models/paralinguistik_s43_f4/model.safetensors
 *.safetensors.tmp
