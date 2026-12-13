@@ -6,6 +6,8 @@ Aplikasi web berbasis **Streamlit** untuk mengklasifikasikan ulasan produk Tokop
 
 ## Tautan Terkait
 
+- **Aplikasi Web Publik (Streamlit Cloud):**  
+  https://indobert-paralinguistic-emotion.streamlit.app/
 - **Repositori Eksperimen & Evaluasi Model:**  
   https://github.com/destadrns/indobert-paralinguistic-emotion
 - **Bobot Model (`model.safetensors`, ±418 MB — GitHub Release `v1.0.0`):**  
